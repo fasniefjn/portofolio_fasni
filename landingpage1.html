@@ -1,0 +1,809 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Pribadi - [Fasni Efwa Juniar]</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Allura&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <header class="nb">
+        <nav class="nb-pill" aria-label="Navigasi utama">
+            <a href="#about" class="nb-brand" aria-label="Fasni Efwa Juniar, ke atas">
+                <span class="nb-avatar">
+                    <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm-7 9a7 7 0 0 1 14 0"></path>
+                    </svg>
+                </span>
+                <span class="nb-name">Fasni <span>Efwa Juniar</span></span>
+            </a>
+
+            <button type="button" class="nb-menu-toggle" id="nb-menu-toggle" aria-label="Buka menu navigasi" aria-controls="nb-links" aria-expanded="false">
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+            </button>
+
+            <div class="nb-links" id="nb-links">
+                <a href="#about" data-spy="about,tentang-saya">Tentang</a>
+                <a href="#skills" data-spy="skills">Keahlian</a>
+                <a href="#projects" data-spy="projects">Portofolio</a>
+                <a href="#experience" data-spy="experience">Pengalaman</a>
+                <a href="#contact" data-spy="contact">Kontak</a>
+            </div>
+
+            <div class="nb-actions">
+                <a href="CV_ats.pdf" download="CV_Fasni_Efwa_Juniar.pdf" class="nb-btn nb-cv" aria-label="Download CV dalam format PDF" title="Download CV">
+                    <i data-lucide="download" class="w-4 h-4"></i>
+                </a>
+                <a href="#contact" class="nb-btn nb-send" aria-label="Hubungi saya" title="Hubungi Saya">
+                    <i data-lucide="send" class="w-4 h-4"></i>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+       <section id="about" class="hero-x pt-28 md:pt-32 pb-10 min-h-screen flex items-center overflow-hidden">
+            <span class="hx-orb hx-orb-1" aria-hidden="true"></span>
+            <span class="hx-orb hx-orb-2" aria-hidden="true"></span>
+            <svg class="hx-lines" viewBox="0 0 1440 800" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M-40 640 C 260 520, 420 760, 760 600 S 1180 300, 1500 420"/>
+                <path d="M-40 700 C 300 600, 480 800, 800 660 S 1200 380, 1500 500"/>
+            </svg>
+
+            <div class="container mx-auto px-5 md:px-6">
+                <div class="relative max-w-6xl min-h-[620px] md:min-h-[690px] mx-auto flex flex-col items-center justify-between text-center overflow-hidden">
+
+                    <!-- Identitas atas (minimalis) -->
+                    <div class="hx-top relative z-30 pt-7 md:pt-10">
+                        <p class="hx-eyebrow"><span></span>Portofolio Pribadi<span></span></p>
+                        <p class="hx-sub">D3 Manajemen Informatika · Politeknik Negeri Lampung</p>
+                    </div>
+
+                    <!-- Dekorasi di belakang -->
+                    <span class="hx-ring hx-ring-1" aria-hidden="true"></span>
+                    <span class="hx-ring hx-ring-2" aria-hidden="true"></span>
+                    <span class="hx-vert" aria-hidden="true">Junior Programmer · Lampung</span>
+
+                    <div class="absolute inset-x-0 top-[39%] -translate-y-1/2 z-10">
+                        <h1 class="hero-portfolio-title font-black text-center text-[#382521]">PORTOFOLIO</h1>
+                    </div>
+
+                    <img src="foto-toga.png" alt="Foto [Fasni Efwa Juniar] mengenakan toga" class="hx-photo absolute z-20 bottom-0 left-1/2 -translate-x-1/2 h-[390px] sm:h-[470px] md:h-[550px] max-w-[88vw] object-contain object-bottom">
+
+                    <!-- Footer: nama (kiri) + keterangan (kanan) -->
+                    <div class="hx-foot">
+                        <div class="hx-sig" aria-label="Fasni Efwa Juniar">
+                            <span class="hx-sig-wrap">
+                                <span class="hx-sig-text" aria-hidden="true">Fasni Efwa Juniar</span>
+                                <span class="hx-pen" aria-hidden="true"></span>
+                            </span>
+                        </div>
+                        <div class="hx-meta">
+                            <p>Presented by Fasni Efwa Juniar</p>
+                            <a href="mailto:fasniefwaj@gmail.com">fasniefwaj@gmail.com</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="tentang-saya" class="ab">
+            <span class="ab-orb ab-orb-1" aria-hidden="true"></span>
+            <span class="ab-orb ab-orb-2" aria-hidden="true"></span>
+            <svg class="ab-curve" viewBox="0 0 1200 600" preserveAspectRatio="none" aria-hidden="true"><path d="M-20 520 C 220 380, 380 600, 620 430 S 1000 140, 1240 260"/></svg>
+
+            <div class="ab-shell">
+                <!-- KIRI: INFORMASI -->
+                <div class="ab-left">
+                    <div class="ab-reveal ab-delay-0">
+                        <span class="experience-eyebrow inline-block px-4 py-1.5 text-primary text-sm font-semibold rounded-full mb-5">Kenali Saya</span>
+                        <h2 class="ab-title">Tentang <span>Saya</span></h2>
+                        <p class="ab-intro">Lulusan D3 Manajemen Informatika, Politeknik Negeri Lampung, yang memiliki minat dan fokus pada Web Development. Memiliki pengalaman dalam pengembangan aplikasi web, perancangan database, serta implementasi RESTful API. Terbiasa mengembangkan solusi berbasis web dan aktif dalam kegiatan organisasi.</p>
+                    </div>
+
+                    <div class="ab-bento">
+                        <!-- IPK -->
+                        <article class="ab-card ab-ipk ab-reveal ab-delay-100">
+                            <div class="ab-ring">
+                                <svg viewBox="0 0 100 100" aria-hidden="true">
+                                    <circle class="ab-ring-bg" cx="50" cy="50" r="44"/>
+                                    <circle class="ab-ring-fg" cx="50" cy="50" r="44"/>
+                                </svg>
+                                <span class="ab-ring-num" data-count="3.81">3.81</span>
+                            </div>
+                            <div>
+                                <span class="ab-label">IPK</span>
+                                <p class="ab-sub">dari skala 4.00</p>
+                            </div>
+                        </article>
+
+                        <!-- PENDIDIKAN -->
+                        <article class="ab-card ab-edu ab-reveal ab-delay-200">
+                            <div class="ab-icon"><i data-lucide="graduation-cap" class="w-5 h-5"></i></div>
+                            <span class="ab-label">Pendidikan</span>
+                            <h3 class="ab-card-title">D3 Manajemen Informatika</h3>
+                            <p class="ab-sub">Politeknik Negeri Lampung</p>
+                        </article>
+
+                        <!-- KEAHLIAN -->
+                        <article class="ab-card ab-skill ab-reveal ab-delay-300">
+                            <div class="ab-card-head">
+                                <div class="ab-icon"><i data-lucide="code-2" class="w-5 h-5"></i></div>
+                                <span class="ab-label">Keahlian</span>
+                            </div>
+                            <h3 class="ab-card-title">Web developer</h3>
+                            <div class="ab-chips">
+                                <span>Backend Developer</span><span>Frontend Developer</span><span>Desain Interface</span><span>Database Desain</span><span>Sistem Analis</span>
+                            </div>
+                        </article>
+
+                        <!-- ORGANISASI -->
+                        <article class="ab-card ab-org ab-reveal ab-delay-400">
+                            <div class="ab-card-head">
+                                <div class="ab-icon"><i data-lucide="users" class="w-5 h-5"></i></div>
+                                <span class="ab-label">Organisasi</span>
+                            </div>
+                            <ul class="ab-timeline">
+                                <li>PSDM Ikatan Mahasiswa Oku Timur</li>
+                                <li>HMJ Teknologi Informasi</li>
+                                <li>Satgas PPKS Polinela</li>
+                                <li>OSIS &amp; Pramuka</li>
+                            </ul>
+                        </article>
+
+                        <!-- LOKASI -->
+                        <article class="ab-card ab-loc ab-reveal ab-delay-500">
+                            <div class="ab-icon"><i data-lucide="map-pin" class="w-5 h-5"></i></div>
+                            <span class="ab-label">Lokasi &amp; Kesiapan</span>
+                            <h3 class="ab-card-title">Bandar Lampung</h3>
+                            <p class="ab-sub">Siap Relokasi &amp; Kerja Remote</p>
+                        </article>
+                    </div>
+
+                </div>
+
+                <!-- KANAN: FOTO -->
+                <div class="ab-right ab-reveal ab-reveal-right ab-delay-150">
+                    <div class="ab-photo">
+                        <span class="ab-blob ab-blob-1" aria-hidden="true"></span>
+                        <span class="ab-blob ab-blob-2" aria-hidden="true"></span>
+                        <span class="ab-dots" aria-hidden="true"></span>
+                        <svg class="ab-ring-deco" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="96"/></svg>
+                        <img src="kerja/aku.png" alt="Fasni Efwa Juniar" loading="lazy">
+                        <span class="ab-badge ab-badge-1"><i data-lucide="sparkles" class="w-4 h-4"></i> IPK 3.81</span>
+                        <span class="ab-badge ab-badge-2"><i data-lucide="map-pin" class="w-4 h-4"></i> Siap Relokasi</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="py-24 relative overflow-hidden border-y border-gray-100 skills-background">
+            <div class="absolute inset-0"></div>
+            <div class="container mx-auto px-6 relative z-10">
+                <div class="text-center mb-14">
+                    <span class="inline-block px-4 py-1.5 bg-green-100 text-primary text-sm font-semibold rounded-full mb-4 uppercase tracking-wider">Keahlian</span>
+                    <h2 class="text-4xl font-bold text-gray-900 mb-4">Hal yang Saya Kerjakan</h2>
+                    <p class="text-gray-600 max-w-2xl mx-auto">Klik tab untuk menyaring keahlian teknis berdasarkan kategori </p>
+                </div>
+                <div id="skill-tabs" class="flex flex-wrap justify-center gap-3 mb-10" role="tablist" aria-label="Kategori keahlian">
+                    <button type="button" class="skill-tab active" data-filter="all" role="tab" aria-selected="true">Semua</button>
+                    <button type="button" class="skill-tab" data-filter="web" role="tab" aria-selected="false">Programming &amp; Web Development</button>
+                    <button type="button" class="skill-tab" data-filter="tools" role="tab" aria-selected="false">Tools &amp; Software</button>
+                    <button type="button" class="skill-tab" data-filter="soft" role="tab" aria-selected="false">Professional Skills</button>
+                </div>
+                <div id="skill-marquee" class="is-hidden max-w-5xl mx-auto mb-8" aria-label="Ikon keahlian">
+                    <div class="skill-marquee-rail" data-direction="right" aria-label="Baris ikon bergerak ke kanan"></div>
+                    <div class="skill-marquee-rail" data-direction="left" aria-label="Baris ikon bergerak ke kiri"></div>
+                    <div class="skill-marquee-rail" data-direction="right" data-row="soft" aria-label="Baris kartu soft skill bergerak ke kanan"></div>
+                </div>
+                <div id="skill-grid" class="grid grid-cols-3 sm:grid-cols-4 lg:grid-cols-6 gap-3 sm:gap-5 max-w-5xl mx-auto">
+                    <!-- ===== PROGRAMMING & WEB DEVELOPMENT ===== -->
+                    <article class="skill-card skill-logo group bg-white/95 rounded-3xl border border-gray-100 p-3 sm:p-4 flex flex-col items-center text-center hover:shadow-xl" data-category="web" title="JavaScript">
+                        <div class="w-full aspect-square flex items-center justify-center p-1"><img src="skill/javascript.png" alt="JavaScript" class="w-full h-full object-contain group-hover:scale-110 transition-transform duration-300" loading="lazy"></div>
+                        <span class="mt-2 text-xs sm:text-sm font-semibold text-gray-700 leading-tight">JavaScript</span>
+                    </article>
+                    <article class="skill-card skill-logo group bg-white/95 rounded-3xl border border-gray-100 p-3 sm:p-4 flex flex-col items-center text-center hover:shadow-xl" data-category="web" title="PHP">
+                        <div class="w-full aspect-square flex items-center justify-center p-1"><img src="skill/php.png" alt="PHP" class="w-full h-full object-contain group-hover:scale-110 transition-transform duration-300" loading="lazy"></div>
+                        <span class="mt-2 text-xs sm:text-sm font-semibold text-gray-700 leading-tight">PHP</span>
+                    </article>
+                    <article class="skill-card skill-logo group bg-white/95 rounded-3xl border border-gray-100 p-3 sm:p-4 flex flex-col items-center text-center hover:shadow-xl" data-category="web" title="Node.js">
+                        <div class="w-full aspect-square flex items-center justify-center p-1"><img src="skill/nodejs.png" alt="Node.js" class="w-full h-full object-contain group-hover:scale-110 transition-transform duration-300" loading="lazy"></div>
+                        <span class="mt-2 text-xs sm:text-sm font-semibold text-gray-700 leading-tight">Node.js</span>
+                    </article>
+                    <article class="skill-card skill-logo group bg-white/95 rounded-3xl border border-gray-100 p-3 sm:p-4 flex flex-col items-center text-center hover:shadow-xl" data-category="web" title="Express.js">
+                        <div class="w-full aspect-square flex items-center justify-center p-1"><img src="skill/expressjs.png" alt="Express.js" class="w-full h-full object-contain group-hover:scale-110 transition-transform duration-300" loading="lazy"></div>
+                        <span class="mt-2 text-xs sm:text-sm font-semibold text-gray-700 leading-tight">Express.js</span>
+                    </article>
+                    <article class="skill-card skill-logo group bg-white/95 rounded-3xl border border-gray-100 p-3 sm:p-4 flex flex-col items-center text-center hover:shadow-xl" data-category="web" title="HTML">
+                        <div class="w-full aspect-square flex items-center justify-center p-1"><img src="skill/html.png" alt="HTML" class="w-full h-full object-contain group-hover:scale-110 transition-transform duration-300" loading="lazy"></div>
+                        <span class="mt-2 text-xs sm:text-sm font-semibold text-gray-700 leading-tight">HTML</span>
+                    </article>
+                    <article class="skill-card skill-logo group bg-white/95 rounded-3xl border border-gray-100 p-3 sm:p-4 flex flex-col items-center text-center hover:shadow-xl" data-category="web" title="CSS">
+                        <div class="w-full aspect-square flex items-center justify-center p-1"><img src="skill/css.png" alt="CSS" class="w-full h-full object-contain group-hover:scale-110 transition-transform duration-300" loading="lazy"></div>
+                        <span class="mt-2 text-xs sm:text-sm font-semibold text-gray-700 leading-tight">CSS</span>
+                    </article>
+                    <article class="skill-card skill-logo group bg-white/95 rounded-3xl border border-gray-100 p-3 sm:p-4 flex flex-col items-center text-center hover:shadow-xl" data-category="web" title="PostgreSQL">
+                        <div class="w-full aspect-square flex items-center justify-center p-1"><img src="skill/postgresql.png" alt="PostgreSQL" class="w-full h-full object-contain group-hover:scale-110 transition-transform duration-300" loading="lazy"></div>
+                        <span class="mt-2 text-xs sm:text-sm font-semibold text-gray-700 leading-tight">PostgreSQL</span>
+                    </article>
+                    <article class="skill-card skill-logo group bg-white/95 rounded-3xl border border-gray-100 p-3 sm:p-4 flex flex-col items-center text-center hover:shadow-xl" data-category="web" title="MySQL">
+                        <div class="w-full aspect-square flex items-center justify-center p-1"><img src="skill/mysql.png" alt="MySQL" class="w-full h-full object-contain group-hover:scale-110 transition-transform duration-300" loading="lazy"></div>
+                        <span class="mt-2 text-xs sm:text-sm font-semibold text-gray-700 leading-tight">MySQL</span>
+                    </article>
+
+                    <!-- ===== TOOLS & SOFTWARE ===== -->
+                    <article class="skill-card skill-logo group bg-white/95 rounded-3xl border border-gray-100 p-3 sm:p-4 flex flex-col items-center text-center hover:shadow-xl" data-category="tools" title="Visual Studio Code">
+                        <div class="w-full aspect-square flex items-center justify-center p-1"><img src="skill/vscode.png" alt="Visual Studio Code" class="w-full h-full object-contain group-hover:scale-110 transition-transform duration-300" loading="lazy"></div>
+                        <span class="mt-2 text-xs sm:text-sm font-semibold text-gray-700 leading-tight">VS Code</span>
+                    </article>
+                    <article class="skill-card skill-logo group bg-white/95 rounded-3xl border border-gray-100 p-3 sm:p-4 flex flex-col items-center text-center hover:shadow-xl" data-category="tools" title="GitHub Desktop">
+                        <div class="w-full aspect-square flex items-center justify-center p-1"><img src="skill/github.png" alt="GitHub Desktop" class="w-full h-full object-contain group-hover:scale-110 transition-transform duration-300" loading="lazy"></div>
+                        <span class="mt-2 text-xs sm:text-sm font-semibold text-gray-700 leading-tight">GitHub</span>
+                    </article>
+                    <article class="skill-card skill-logo group bg-white/95 rounded-3xl border border-gray-100 p-3 sm:p-4 flex flex-col items-center text-center hover:shadow-xl" data-category="tools" title="Enterprise Architect">
+                        <div class="w-full aspect-square flex items-center justify-center p-1"><img src="skill/enterprise_architect.png" alt="Enterprise Architect" class="w-full h-full object-contain group-hover:scale-110 transition-transform duration-300" loading="lazy"></div>
+                        <span class="mt-2 text-xs sm:text-sm font-semibold text-gray-700 leading-tight">Enterprise Architect</span>
+                    </article>
+                    <article class="skill-card skill-logo group bg-white/95 rounded-3xl border border-gray-100 p-3 sm:p-4 flex flex-col items-center text-center hover:shadow-xl" data-category="tools" title="yEd">
+                        <div class="w-full aspect-square flex items-center justify-center p-1"><img src="skill/yed.png" alt="yEd" class="w-full h-full object-contain group-hover:scale-110 transition-transform duration-300" loading="lazy"></div>
+                        <span class="mt-2 text-xs sm:text-sm font-semibold text-gray-700 leading-tight">yEd</span>
+                    </article>
+                    <article class="skill-card skill-logo group bg-white/95 rounded-3xl border border-gray-100 p-3 sm:p-4 flex flex-col items-center text-center hover:shadow-xl" data-category="tools" title="Draw.io">
+                        <div class="w-full aspect-square flex items-center justify-center p-1"><img src="skill/draw.png" alt="Draw.io" class="w-full h-full object-contain group-hover:scale-110 transition-transform duration-300" loading="lazy"></div>
+                        <span class="mt-2 text-xs sm:text-sm font-semibold text-gray-700 leading-tight">Draw.io</span>
+                    </article>
+                    <article class="skill-card skill-logo group bg-white/95 rounded-3xl border border-gray-100 p-3 sm:p-4 flex flex-col items-center text-center hover:shadow-xl" data-category="tools" title="Microsoft Office">
+                        <div class="w-full aspect-square flex items-center justify-center p-1"><img src="skill/office.jpeg" alt="Microsoft Office" class="w-full h-full object-contain group-hover:scale-110 transition-transform duration-300" loading="lazy"></div>
+                        <span class="mt-2 text-xs sm:text-sm font-semibold text-gray-700 leading-tight">Office</span>
+                    </article>
+                    <article class="skill-card skill-logo group bg-white/95 rounded-3xl border border-gray-100 p-3 sm:p-4 flex flex-col items-center text-center hover:shadow-xl" data-category="tools" title="Canva">
+                        <div class="w-full aspect-square flex items-center justify-center p-1"><img src="skill/canva.png" alt="Canva" class="w-full h-full object-contain group-hover:scale-110 transition-transform duration-300" loading="lazy"></div>
+                        <span class="mt-2 text-xs sm:text-sm font-semibold text-gray-700 leading-tight">Canva</span>
+                    </article>
+                    <article class="skill-card skill-logo group bg-white/95 rounded-3xl border border-gray-100 p-3 sm:p-4 flex flex-col items-center text-center hover:shadow-xl" data-category="tools" title="Postman">
+                        <div class="w-full aspect-square flex items-center justify-center p-1"><img src="skill/postman.png" alt="Postman" class="w-full h-full object-contain group-hover:scale-110 transition-transform duration-300" loading="lazy"></div>
+                        <span class="mt-2 text-xs sm:text-sm font-semibold text-gray-700 leading-tight">Postman</span>
+                    </article>
+
+                    <!-- ===== PROFESSIONAL SKILLS (kartu lama di bawah ini tetap) ===== -->
+                                                          
+                    <article class="skill-card bg-white/95 rounded-3xl border border-gray-100 p-7 hover:shadow-xl transition-shadow group" data-category="soft">
+                        <div class="flex items-start justify-between mb-5">
+                            <div class="w-12 h-12 bg-green-100 text-primary rounded-2xl flex items-center justify-center group-hover:scale-110 transition-transform"><i data-lucide="flag" class="w-6 h-6"></i></div>
+                            <span class="text-xs font-bold text-primary bg-green-100 px-3 py-1 rounded-full">Soft Skill</span>
+                        </div>
+                        <h3 class="text-lg font-bold mb-2 text-gray-900">Kepemimpinan (Leadership)</h3>
+                        <p class="text-gray-500 text-sm leading-relaxed">Dipercaya sebagai Kepala Bidang PSDM Ikatan Mahasiswa Oku Timur dan Ketua OSIS SMK Negeri 1 Semendawai Suku III.</p>
+                    </article>
+                    <article class="skill-card bg-white/95 rounded-3xl border border-gray-100 p-7 hover:shadow-xl transition-shadow group" data-category="soft">
+                        <div class="flex items-start justify-between mb-5">
+                            <div class="w-12 h-12 bg-green-100 text-primary rounded-2xl flex items-center justify-center group-hover:scale-110 transition-transform"><i data-lucide="clock" class="w-6 h-6"></i></div>
+                            <span class="text-xs font-bold text-primary bg-green-100 px-3 py-1 rounded-full">Soft Skill</span>
+                        </div>
+                        <h3 class="text-lg font-bold mb-2 text-gray-900">Manajemen Waktu (Time Management)</h3>
+                        <p class="text-gray-500 text-sm leading-relaxed">Menyeimbangkan perkuliahan, kegiatan organisasi, PKL, dan penyusunan Tugas Akhir secara terjadwal.</p>
+                    </article>
+                    <article class="skill-card bg-white/95 rounded-3xl border border-gray-100 p-7 hover:shadow-xl transition-shadow group" data-category="soft">
+                        <div class="flex items-start justify-between mb-5">
+                            <div class="w-12 h-12 bg-green-100 text-primary rounded-2xl flex items-center justify-center group-hover:scale-110 transition-transform"><i data-lucide="users" class="w-6 h-6"></i></div>
+                            <span class="text-xs font-bold text-primary bg-green-100 px-3 py-1 rounded-full">Soft Skill</span>
+                        </div>
+                        <h3 class="text-lg font-bold mb-2 text-gray-900">Kerja Tim (Teamwork)</h3>
+                        <p class="text-gray-500 text-sm leading-relaxed">Berkolaborasi dan berkomunikasi secara efektif dalam tim.</p>
+                    </article>
+                    <article class="skill-card bg-white/95 rounded-3xl border border-gray-100 p-7 hover:shadow-xl transition-shadow group" data-category="soft">
+                        <div class="flex items-start justify-between mb-5">
+                            <div class="w-12 h-12 bg-green-100 text-primary rounded-2xl flex items-center justify-center group-hover:scale-110 transition-transform"><i data-lucide="shield-check" class="w-6 h-6"></i></div>
+                            <span class="text-xs font-bold text-primary bg-green-100 px-3 py-1 rounded-full">Soft Skill</span>
+                        </div>
+                        <h3 class="text-lg font-bold mb-2 text-gray-900">Tanggung Jawab (Responsibility)</h3>
+                        <p class="text-gray-500 text-sm leading-relaxed">Mengemban amanah sebagai Bendahara Umum II HMJ TI dan Sekretaris Umum Pramuka, serta menuntaskan PKL dan Tugas Akhir.</p>
+                    </article>
+                    <article class="skill-card bg-white/95 rounded-3xl border border-gray-100 p-7 hover:shadow-xl transition-shadow group" data-category="soft">
+                        <div class="flex items-start justify-between mb-5">
+                            <div class="w-12 h-12 bg-green-100 text-primary rounded-2xl flex items-center justify-center group-hover:scale-110 transition-transform"><i data-lucide="mic" class="w-6 h-6"></i></div>
+                            <span class="text-xs font-bold text-primary bg-green-100 px-3 py-1 rounded-full">Soft Skill</span>
+                        </div>
+                        <h3 class="text-lg font-bold mb-2 text-gray-900">Public Speaking</h3>
+                        <p class="text-gray-500 text-sm leading-relaxed">Terbiasa berbicara di depan umum dan dipercaya beberapa kali sebagai MC dan moderator dalam berbagai kegiatan.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="py-24 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-14">
+                    <span class="inline-block px-4 py-1.5 bg-green-50 text-primary text-sm font-semibold rounded-full mb-4">Karya Pilihan</span>
+                    <h2 class="text-4xl font-bold text-gray-900 mb-4">Project dan Sertifikat</h2>
+                    <p class="text-gray-600 max-w-2xl mx-auto">Pilih folder untuk melihat aplikasi yang saya bangun, karya desain, dan sertifikat saya.</p>
+                </div>
+                <div id="project-tabs" class="grid grid-cols-1 sm:grid-cols-3 gap-6 lg:gap-8 max-w-6xl mx-auto mb-12" role="tablist" aria-label="Kategori proyek">
+                    <button type="button" class="project-tab folder-card folder-apps" id="project-tab-apps" data-target="project-apps" role="tab" aria-controls="project-apps" aria-selected="false">
+                        <span class="fc-back" aria-hidden="true"></span>
+                        <span class="fc-papers" aria-hidden="true">
+                            <span class="fc-paper fc-p1"><img src="peta.png" alt="" loading="lazy"></span>
+                            <span class="fc-paper fc-p2"><img src="database.png" alt="" loading="lazy"></span>
+                            <span class="fc-paper fc-p3"><img src="pos.png" alt="" loading="lazy"></span>
+                        </span>
+                        <span class="fc-front">
+                            <span class="fc-count">4 Proyek</span>
+                            <span class="fc-row"><span class="fc-title">Aplikasi</span><span class="fc-arrow" aria-hidden="true">&rarr;</span></span>
+                        </span>
+                    </button>
+                    <button type="button" class="project-tab folder-card folder-design" id="project-tab-design" data-target="project-design" role="tab" aria-controls="project-design" aria-selected="false">
+                        <span class="fc-back" aria-hidden="true"></span>
+                        <span class="fc-papers" aria-hidden="true">
+                            <span class="fc-paper fc-p1"><img src="foto1.png" alt="" loading="lazy"></span>
+                            <span class="fc-paper fc-p2"><img src="foto2.png" alt="" loading="lazy"></span>
+                            <span class="fc-paper fc-p3"><img src="foto3.png" alt="" loading="lazy"></span>
+                        </span>
+                        <span class="fc-front">
+                            <span class="fc-count">8 Karya</span>
+                            <span class="fc-row"><span class="fc-title">Design</span><span class="fc-arrow" aria-hidden="true">&rarr;</span></span>
+                        </span>
+                    </button>
+                    <button type="button" class="project-tab folder-card folder-certs" id="project-tab-certs" data-target="project-certs" role="tab" aria-controls="project-certs" aria-selected="false">
+                        <span class="fc-back" aria-hidden="true"></span>
+                        <span class="fc-papers" aria-hidden="true">
+                            <span class="fc-paper fc-p1"><img src="sertif1.png" alt="" loading="lazy"></span>
+                            <span class="fc-paper fc-p2"><img src="sertif2.png" alt="" loading="lazy"></span>
+                            <span class="fc-paper fc-p3"><img src="sertif3.png" alt="" loading="lazy"></span>
+                        </span>
+                        <span class="fc-front">
+                            <span class="fc-count">5 Sertifikat</span>
+                            <span class="fc-row"><span class="fc-title">Sertifikat</span><span class="fc-arrow" aria-hidden="true">&rarr;</span></span>
+                        </span>
+                    </button>
+                </div>
+                        
+
+                <!-- PANEL: APLIKASI -->
+                <div id="project-apps" class="project-panel is-hidden grid md:grid-cols-2 gap-6 max-w-5xl mx-auto" role="tabpanel" aria-labelledby="project-tab-apps" aria-hidden="true">
+                    <article class="group p-7 rounded-3xl border-2 border-gray-100 flex flex-col hover:border-primary hover:shadow-2xl hover:shadow-green-100 transition-all duration-300">
+                        <div class="h-52 rounded-2xl overflow-hidden bg-gray-50 mb-6">
+                            <img src="peta.png" alt="Tampilan Peta Interaktif Politeknik Negeri Lampung" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" loading="lazy">
+                        </div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-primary mb-2">Website</span>
+                        <h3 class="text-xl font-bold text-gray-900 mb-3">Peta Interaktif Politeknik Negeri Lampung</h3>
+                        <p class="text-gray-500 text-sm leading-relaxed flex-grow">Pengembangan sistem peta interaktif berbasis web untuk lingkungan kampus Politeknik Negeri Lampung sebagai proyek mandiri, dengan fokus pada penyajian informasi lokasi dan navigasi area kampus secara digital.</p>
+                        <div class="mt-6 flex items-center justify-between gap-3">
+                            <a href="https://peta-polinela.vercel.app/" target="_blank" rel="noopener noreferrer" class="font-bold text-primary text-sm hover:underline">Kunjungi Website &rarr;</a>
+                            <button type="button" class="app-gallery-btn" data-folder="peta" data-count="4" data-title="Peta Interaktif Politeknik Negeri Lampung" aria-label="Lihat galeri dokumentasi Peta Interaktif"><i data-lucide="images" class="w-4 h-4"></i><span>4 foto</span></button>
+                        </div>
+                    </article>
+                    <article class="group p-7 rounded-3xl border-2 border-gray-100 flex flex-col hover:border-primary hover:shadow-2xl hover:shadow-green-100 transition-all duration-300">
+                        <div class="h-52 rounded-2xl overflow-hidden bg-gray-50 mb-6">
+                            <img src="database.png" alt="Tampilan Aplikasi Kepegawaian PT. Evolusi Teknologi Solusi" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" loading="lazy">
+                        </div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-primary mb-2">Website</span>
+                        <h3 class="text-xl font-bold text-gray-900 mb-3">Aplikasi Kepegawaian PT. Evolusi Teknologi Solusi</h3>
+                        <p class="text-gray-500 text-sm leading-relaxed flex-grow">Pengembangan aplikasi kepegawaian berbasis web untuk PT Evolusi Teknologi Solusi sebagai proyek Tugas Akhir, yang telah berhasil diimplementasikan dan digunakan perusahaan sebagai salah satu sistem penting dalam mendukung operasional serta pengelolaan data kepegawaian.</p>
+                        <div class="mt-6 flex items-center justify-between gap-3">
+                            <a href="https://database.evoteks.org/" target="_blank" rel="noopener noreferrer" class="font-bold text-primary text-sm hover:underline">Kunjungi Website &rarr;</a>
+                            <button type="button" class="app-gallery-btn" data-folder="database" data-count="4" data-title="Aplikasi Kepegawaian PT. Evolusi Teknologi Solusi" aria-label="Lihat galeri dokumentasi Aplikasi Kepegawaian"><i data-lucide="images" class="w-4 h-4"></i><span>4 foto</span></button>
+                        </div>
+                    </article>
+                    <article class="group p-7 rounded-3xl border-2 border-gray-100 flex flex-col hover:border-primary hover:shadow-2xl hover:shadow-green-100 transition-all duration-300">
+                        <div class="h-52 rounded-2xl overflow-hidden bg-gray-50 mb-6">
+                            <img src="pos.png" alt="Tampilan Aplikasi Point of Sale" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" loading="lazy">
+                        </div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-primary mb-2">Website</span>
+                        <h3 class="text-xl font-bold text-gray-900 mb-3">Aplikasi Point of Sale</h3>
+                        <p class="text-gray-500 text-sm leading-relaxed flex-grow">Aplikasi Point of Sale berbasis web dengan back-end Node.js, Express.js, dan PostgreSQL, dibangun saat PKL sebagai Web Developer di PT Evoteks.</p>
+                        <div class="mt-6 flex items-center justify-between gap-3">
+                            <a href="https://kasirlokal.my.id" target="_blank" rel="noopener noreferrer" class="font-bold text-primary text-sm hover:underline">Kunjungi Website &rarr;</a>
+                            <button type="button" class="app-gallery-btn" data-folder="pos" data-count="6" data-title="Aplikasi Point of Sale" aria-label="Lihat galeri dokumentasi Aplikasi Point of Sale"><i data-lucide="images" class="w-4 h-4"></i><span>6 foto</span></button>
+                        </div>
+                    </article>
+                    <article class="group p-7 rounded-3xl border-2 border-gray-100 flex flex-col hover:border-primary hover:shadow-2xl hover:shadow-green-100 transition-all duration-300">
+                        <div class="h-52 rounded-2xl overflow-hidden bg-gray-50 mb-6">
+                            <img src="warna.jpeg" alt="Tampilan Aplikasi Mewarnai Anak" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500" loading="lazy">
+                        </div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-primary mb-2">Mobile</span>
+                        <h3 class="text-xl font-bold text-gray-900 mb-3">Aplikasi Mewarnai Anak</h3>
+                        <p class="text-gray-500 text-sm leading-relaxed flex-grow">Aplikasi mewarnai untuk anak berbasis mobile (Java), dikerjakan melalui Project Based Learning.</p>
+                        <div class="mt-6 flex items-center justify-between gap-3">
+                            <span class="font-bold text-gray-400 text-sm">Aplikasi Mobile (Java)</span>
+                            <button type="button" class="app-gallery-btn" data-folder="warna" data-count="4" data-title="Aplikasi Mewarnai Anak" aria-label="Lihat galeri dokumentasi Aplikasi Mewarnai Anak"><i data-lucide="images" class="w-4 h-4"></i><span>4 foto</span></button>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- PANEL: DESIGN -->
+                <div id="project-design" class="project-panel is-hidden grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto" role="tabpanel" aria-labelledby="project-tab-design" aria-hidden="true">
+                    <article class="group p-4 rounded-3xl border-2 border-gray-100 flex flex-col hover:border-primary hover:shadow-2xl hover:shadow-green-100 transition-all duration-300">
+                        <div class="h-56 rounded-2xl overflow-hidden bg-gray-50 flex items-center justify-center">
+                            <img src="foto1.png" alt="Logo 1" class="w-full h-full object-contain p-2 group-hover:scale-105 transition-transform duration-500" loading="lazy">
+                        </div>
+                        <p class="text-center font-semibold text-gray-900 mt-4 mb-1">Logo produk milik pribadi</p>
+                    </article>
+                    <article class="group p-4 rounded-3xl border-2 border-gray-100 flex flex-col hover:border-primary hover:shadow-2xl hover:shadow-green-100 transition-all duration-300">
+                        <div class="h-56 rounded-2xl overflow-hidden bg-gray-50 flex items-center justify-center">
+                            <img src="foto2.png" alt="Logo 2" class="w-full h-full object-contain p-2 group-hover:scale-105 transition-transform duration-500" loading="lazy">
+                        </div>
+                        <p class="text-center font-semibold text-gray-900 mt-4 mb-1">Logo Hangtag</p>
+                    </article>
+                    <article class="group p-4 rounded-3xl border-2 border-gray-100 flex flex-col hover:border-primary hover:shadow-2xl hover:shadow-green-100 transition-all duration-300">
+                        <div class="h-56 rounded-2xl overflow-hidden bg-gray-50 flex items-center justify-center">
+                            <img src="foto3.png" alt="Foto 3" class="w-full h-full object-contain p-2 group-hover:scale-105 transition-transform duration-500" loading="lazy">
+                        </div>
+                        <p class="text-center font-semibold text-gray-900 mt-4 mb-1">Logo Produk Pribadi</p>
+                    </article>
+                    <article class="group p-4 rounded-3xl border-2 border-gray-100 flex flex-col hover:border-primary hover:shadow-2xl hover:shadow-green-100 transition-all duration-300">
+                        <div class="h-56 rounded-2xl overflow-hidden bg-gray-50 flex items-center justify-center">
+                            <img src="foto4.png" alt="Foto 4" class="w-full h-full object-contain p-2 group-hover:scale-105 transition-transform duration-500" loading="lazy">
+                        </div>
+                        <p class="text-center font-semibold text-gray-900 mt-4 mb-1">Info Grafis</p>
+                    </article>
+                    <article class="group p-4 rounded-3xl border-2 border-gray-100 flex flex-col hover:border-primary hover:shadow-2xl hover:shadow-green-100 transition-all duration-300">
+                        <div class="h-56 rounded-2xl overflow-hidden bg-gray-50 flex items-center justify-center">
+                            <img src="foto5.png" alt="Foto 5" class="w-full h-full object-contain p-2 group-hover:scale-105 transition-transform duration-500" loading="lazy">
+                        </div>
+                        <p class="text-center font-semibold text-gray-900 mt-4 mb-1">Poster Makanan</p>
+                    </article>
+                    <article class="group p-4 rounded-3xl border-2 border-gray-100 flex flex-col hover:border-primary hover:shadow-2xl hover:shadow-green-100 transition-all duration-300">
+                        <div class="h-56 rounded-2xl overflow-hidden bg-gray-50 flex items-center justify-center">
+                            <img src="foto6.png" alt="Foto 6" class="w-full h-full object-contain p-2 group-hover:scale-105 transition-transform duration-500" loading="lazy">
+                        </div>
+                        <p class="text-center font-semibold text-gray-900 mt-4 mb-1">Nomor Dada</p>
+                    </article>
+                    <article class="group p-4 rounded-3xl border-2 border-gray-100 flex flex-col hover:border-primary hover:shadow-2xl hover:shadow-green-100 transition-all duration-300">
+                        <div class="h-56 rounded-2xl overflow-hidden bg-gray-50 flex items-center justify-center">
+                            <img src="foto7.png" alt="Foto 7" class="w-full h-full object-contain p-2 group-hover:scale-105 transition-transform duration-500" loading="lazy">
+                        </div>
+                        <p class="text-center font-semibold text-gray-900 mt-4 mb-1">Cover Proposal</p>
+                    </article>
+                    <article class="group p-4 rounded-3xl border-2 border-gray-100 flex flex-col hover:border-primary hover:shadow-2xl hover:shadow-green-100 transition-all duration-300">
+                        <div class="h-56 rounded-2xl overflow-hidden bg-gray-50 flex items-center justify-center">
+                            <img src="foto8.png" alt="Foto 8" class="w-full h-full object-contain p-2 group-hover:scale-105 transition-transform duration-500" loading="lazy">
+                        </div>
+                        <p class="text-center font-semibold text-gray-900 mt-4 mb-1">Piagam</p>
+                    </article>
+                </div>
+
+                <!-- PANEL: SERTIFIKAT -->
+                <div id="project-certs" class="project-panel is-hidden grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto" role="tabpanel" aria-labelledby="project-tab-certs" aria-hidden="true">
+                    <!-- Sertifikat 1: 2 lembar bertumpuk -->
+                    <article class="group p-4 rounded-3xl border-2 border-gray-100 flex flex-col hover:border-primary hover:shadow-2xl hover:shadow-green-100 transition-all duration-300" data-images="sertif1.png,sertif12.png">
+                        <div class="cert-stack h-56 rounded-2xl bg-gray-50">
+                            <img src="sertif12.png" alt="Sertifikat 1 - lembar 2" class="cert-stack-back" loading="lazy">
+                            <img src="sertif1.png" alt="Sertifikat 1 - lembar 1" class="cert-stack-front" loading="lazy">
+                        </div>
+                        <p class="text-center font-semibold text-gray-900 mt-4 mb-1">Sertifikat Kompetensi Teknik Komputer dan Jaringan (TKJ) – KKNI Level II, BNSP.</p>
+                        <span class="block text-center text-xs text-gray-500">2 lembar sertifikat</span>
+                    </article>
+                    <article class="group p-4 rounded-3xl border-2 border-gray-100 flex flex-col hover:border-primary hover:shadow-2xl hover:shadow-green-100 transition-all duration-300">
+                        <div class="h-56 rounded-2xl overflow-hidden bg-gray-50 flex items-center justify-center">
+                            <img src="sertif2.png" alt="Sertifikat 2" class="w-full h-full object-contain p-2 group-hover:scale-105 transition-transform duration-500" loading="lazy">
+                        </div>
+                        <p class="text-center font-semibold text-gray-900 mt-4 mb-1">Database Design|Oracle Academy</p>
+                    </article>
+                    <article class="group p-4 rounded-3xl border-2 border-gray-100 flex flex-col hover:border-primary hover:shadow-2xl hover:shadow-green-100 transition-all duration-300">
+                        <div class="h-56 rounded-2xl overflow-hidden bg-gray-50 flex items-center justify-center">
+                            <img src="sertif3.png" alt="Sertifikat 3" class="w-full h-full object-contain p-2 group-hover:scale-105 transition-transform duration-500" loading="lazy">
+                        </div>
+                        <p class="text-center font-semibold text-gray-900 mt-4 mb-1">IBM SkillsBuild</p>
+                    </article>
+                    <article class="group p-4 rounded-3xl border-2 border-gray-100 flex flex-col hover:border-primary hover:shadow-2xl hover:shadow-green-100 transition-all duration-300">
+                        <div class="h-56 rounded-2xl overflow-hidden bg-gray-50 flex items-center justify-center">
+                            <img src="sertif4.png" alt="Sertifikat 4" class="w-full h-full object-contain p-2 group-hover:scale-105 transition-transform duration-500" loading="lazy">
+                        </div>
+                        <p class="text-center font-semibold text-gray-900 mt-4 mb-1">IBM SkillsBuild</p>
+                    </article>
+                    <article class="group p-4 rounded-3xl border-2 border-gray-100 flex flex-col hover:border-primary hover:shadow-2xl hover:shadow-green-100 transition-all duration-300">
+                        <div class="h-56 rounded-2xl overflow-hidden bg-gray-50 flex items-center justify-center">
+                            <img src="sertif5.png" alt="Sertifikat 5" class="w-full h-full object-contain p-2 group-hover:scale-105 transition-transform duration-500" loading="lazy">
+                        </div>
+                        <p class="text-center font-semibold text-gray-900 mt-4 mb-1">MikroTik Certified Network Associate</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="experience-section py-24">
+            <div class="container mx-auto px-4 md:px-6 max-w-7xl">
+                <div class="text-center mb-10 md:mb-12">
+                    <span class="experience-eyebrow inline-block px-4 py-1.5 text-primary text-sm font-semibold rounded-full mb-4">Perjalanan</span>
+                    <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Pengalaman</h2>
+                    <p class="text-gray-500 text-base md:text-lg">Perjalanan, peran, dan cerita di balik setiap pengalaman.</p>
+                </div>
+
+                <!-- TOGGLE SWITCH -->
+                <div class="flex justify-center mb-10">
+                    <div id="exp-switch" class="exp-switch" data-active="kerja" role="tablist" aria-label="Jenis pengalaman">
+                        <span class="exp-switch-thumb" aria-hidden="true"></span>
+                        <button type="button" class="exp-switch-btn active" data-key="kerja" data-target="exp-panel-kerja" role="tab" aria-selected="true">Pengalaman Kerja</button>
+                        <button type="button" class="exp-switch-btn" data-key="org" data-target="exp-panel-org" role="tab" aria-selected="false">Pengalaman Organisasi</button>
+                    </div>
+                </div>
+
+                <!-- PANEL: PENGALAMAN KERJA -->
+                <div id="exp-panel-kerja" class="exp-panel is-visible" role="tabpanel" aria-hidden="false">
+                    <div class="exp-track" aria-label="Daftar pengalaman kerja">
+                        <div class="exp-slide">
+                            <article class="exp-card">
+                                <div class="exp-photos" data-count="2">
+                                    <button type="button" class="exp-photo" aria-label="Perbesar foto 1"><img src="kerja/foto1.png" alt="Dokumentasi PKL PT Evoteks - foto 1" loading="lazy"></button>
+                                    <button type="button" class="exp-photo" aria-label="Perbesar foto 2"><img src="kerja/foto2.png" alt="Dokumentasi PKL PT Evoteks - foto 2" loading="lazy"></button>
+                                </div>
+                                <div class="p-7 md:p-10 flex flex-col justify-center">
+                                    <span class="text-xs font-semibold text-gray-500 bg-gray-100 px-3 py-1 rounded-full w-fit">Feb 2026 – Jun 2026</span>
+                                    <h4 class="text-2xl font-bold text-gray-900 mt-5">Intern Web Developer</h4>
+                                    <p class="text-primary font-semibold mt-1">PT Evolusi Teknologi Solusi (PKL)</p>
+                                    <p class="exp-loc"><i data-lucide="map-pin" class="w-5 h-5"></i><span>Jakarta Barat, DKI Jakarta</span></p>
+                                    <ul class="mt-5 pt-5 border-t border-gray-100 space-y-2 text-sm text-gray-600 list-disc pl-5 leading-relaxed">
+                                        <li>Mengembangkan aplikasi Point of Sale (POS) berbasis web untuk membantu proses transaksi penjualan, pengelolaan stok barang, pencatatan data pelanggan, serta penyusunan laporan penjualan secara terstruktur dan efisien.</li>
+                                        <li>Merancang aplikasi database kepegawaian berbasis Website: struktur data, endpoint API, dan alur sistem end-to-end, siap dipakai tim internal.</li>
+                                    </ul>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="exp-slide">
+                            <article class="exp-card">
+                                <div class="exp-photos" data-count="2">
+                                    <button type="button" class="exp-photo" aria-label="Perbesar foto 1"><img src="kerja/foto3.png" alt="CV Kingstone - foto 1" loading="lazy"></button>
+                                </div>
+                                <div class="p-7 md:p-10 flex flex-col justify-center">
+                                    <span class="text-xs font-semibold text-gray-500 bg-gray-100 px-3 py-1 rounded-full w-fit">Apr 2023 – Agu 2023</span>
+                                    <h4 class="text-2xl font-bold text-gray-900 mt-4">Staff Operasional</h4>
+                                    <p class="text-primary font-semibold mt-1">CV Kingstone</p>
+                                    <p class="exp-loc"><i data-lucide="map-pin" class="w-5 h-5"></i><span>Kota Metro, Lampung</span></p>
+                                    <ul class="mt-5 pt-5 border-t border-gray-100 space-y-2 text-sm text-gray-600 list-disc pl-5 leading-relaxed">
+                                        <li>Melayani transaksi fotokopi, cetak, penjilidan, dan laminasi secara cepat dan akurat.</li>
+                                    </ul>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PANEL: PENGALAMAN ORGANISASI -->
+                <div id="exp-panel-org" class="exp-panel is-hidden" role="tabpanel" aria-hidden="true">
+                    <div class="exp-track" aria-label="Daftar pengalaman organisasi">
+                        <div class="exp-slide">
+                            <article class="exp-card">
+                                <div class="exp-photos" data-count="1">
+                                    <button type="button" class="exp-photo" aria-label="Perbesar foto 1"><img src="kerja/ikam1.png" alt="Kepala Bidang PSDM - foto 1" loading="lazy"></button>
+                                    <button type="button" class="exp-photo" aria-label="Perbesar foto 2"><img src="kerja/ikam2.png" alt="Kepala Bidang PSDM - foto 2" loading="lazy"></button>
+                                </div>
+                                <div class="p-7 md:p-10 flex flex-col justify-center">
+                                    <span class="text-xs font-semibold text-gray-500 bg-gray-100 px-3 py-1 rounded-full w-fit">Mar 2025 – Des 2025</span>
+                                    <img src="kerja/foto5.png" alt="Kepala Bidang PSDM" class="exp-cutout" loading="lazy">
+                                    <h4 class="text-2xl font-bold text-gray-900 mt-4">Kepala Bidang PSDM</h4>
+                                    <p class="text-primary font-semibold mt-1">Ikatan Mahasiswa Oku Timur</p>
+                                    <ul class="mt-5 pt-5 border-t border-gray-100 space-y-2 text-sm text-gray-600 list-disc pl-5 leading-relaxed">
+                                        <li>Memimpin dan mengoordinasikan bidang Pengembangan Sumber Daya Manusia (PSDM) dalam menjalankan program kerja organisasi.</li>
+                                        <li>MBertanggung jawab dalam proses perekrutan dan pengembangan anggota baru guna meningkatkan kualitas serta partisipasi anggota.</li>
+                                         <li>Membangun dan menjaga hubungan komunikasi serta koordinasi yang harmonis antarbidang dan seluruh anggota organisasi.</li>
+                                         <li>MMendorong terciptanya lingkungan organisasi yang kolaboratif, solid, dan saling mendukung.</li>
+                                    </ul>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="exp-slide">
+                            <article class="exp-card">
+                                <div class="exp-photos" data-count="1">
+                                    <button type="button" class="exp-photo" aria-label="Perbesar foto 1"><img src="kerja/hmj1.png" alt="Bendahara Umum II - foto 1" loading="lazy"></button>
+                                    <button type="button" class="exp-photo" aria-label="Perbesar foto 2"><img src="kerja/hmj2.png" alt="Bendahara Umum II - foto 2" loading="lazy"></button>
+                                </div>
+                                <div class="p-7 md:p-10 flex flex-col justify-center">
+                                    <span class="text-xs font-semibold text-gray-500 bg-gray-100 px-3 py-1 rounded-full w-fit">Apr 2025 – Des 2025</span>
+                                    <img src="kerja/foto6.png" alt="Bendahara Umum II" class="exp-cutout exp-cutout-left" loading="lazy">
+                                    <h4 class="text-2xl font-bold text-gray-900 mt-4">Bendahara Umum II</h4>
+                                    <p class="text-primary font-semibold mt-1">Himpunan Mahasiswa Jurusan Teknologi Informasi</p>
+                                    <ul class="mt-5 pt-5 border-t border-gray-100 space-y-2 text-sm text-gray-600 list-disc pl-5 leading-relaxed">
+                                        <li>Menyusun laporan keuangan secara rutin setiap bulan</li>
+                                        <li>Mengelola dan menyusun laporan keuangan selama satu periode kepengurusan</li>
+                                        <li>Menyusun Rencana Anggaran Biaya (RAB) untuk setiap program kerja organisasi.</li>
+                                        <li>Membuat laporan pertanggungjawaban keuangan pada setiap pelaksanaan program kerja.</li>
+
+                                    </ul>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="exp-slide">
+                            <article class="exp-card">
+                                <div class="exp-photos" data-count="1">
+                                    <button type="button" class="exp-photo" aria-label="Perbesar foto 1"><img src="kerja/ppks1.png" alt="Anggota Satgas PPKS - foto 1" loading="lazy"></button>
+<button type="button" class="exp-photo" aria-label="Perbesar foto 2"><img src="kerja/ppks2.png" alt="Anggota Satgas PPKS - foto 2" loading="lazy"></button>
+                                </div>
+                                <div class="p-7 md:p-10 flex flex-col justify-center">
+                                    <span class="text-xs font-semibold text-gray-500 bg-gray-100 px-3 py-1 rounded-full w-fit">Nov 2024 – Jan 2025</span>
+                                    <h4 class="text-2xl font-bold text-gray-900 mt-4">Anggota Satgas PPKS</h4>
+                                    <p class="text-primary font-semibold mt-1">Politeknik Negeri Lampung</p>
+                                    <ul class="mt-5 pt-5 border-t border-gray-100 space-y-2 text-sm text-gray-600 list-disc pl-5 leading-relaxed">
+                                        <li>Menjadi anggota Satuan Tugas Pencegahan dan Penanganan Kekerasan Seksual (PPKS) di lingkungan Politeknik Negeri Lampung.</li>
+                                    </ul>
+                                    <button type="button" class="exp-doc" aria-label="Perbesar foto dokumentasi Satgas PPKS"><img src="kerja/foto7.png" alt="Dokumentasi Anggota Satgas PPKS" loading="lazy"></button>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="exp-slide">
+                            <article class="exp-card">
+                                <div class="exp-photos" data-count="1">
+                                    <button type="button" class="exp-photo" aria-label="Perbesar foto 1"><img src="kerja/osis1.png" alt="Ketua OSIS - foto 1" loading="lazy"></button>
+<button type="button" class="exp-photo" aria-label="Perbesar foto 2"><img src="kerja/osis2.png" alt="Ketua OSIS - foto 2" loading="lazy"></button>
+                                </div>
+                                <div class="p-7 md:p-10 flex flex-col justify-center">
+                                    <span class="text-xs font-semibold text-gray-500 bg-gray-100 px-3 py-1 rounded-full w-fit">Mar 2021 – Mar 2022</span>
+                                    <img src="kerja/foto8.png" alt="Ketua OSIS" class="exp-cutout exp-cutout-left" loading="lazy">
+                                    <h4 class="text-2xl font-bold text-gray-900 mt-4">Ketua OSIS</h4>
+                                    <p class="text-primary font-semibold mt-1">SMK Negeri 1 Semendawai Suku III</p>
+                                    <ul class="mt-5 pt-5 border-t border-gray-100 space-y-2 text-sm text-gray-600 list-disc pl-5 leading-relaxed">
+                                        <li>Menjadi bagian dari kepengurusan OSIS angkatan pertama setelah organisasi mengalami kevakuman selama pandemi COVID-19. Berperan dalam mengaktifkan kembali organisasi, membangun struktur kepengurusan, serta mengoordinasikan siswa dalam menjalankan berbagai kegiatan dan program kerja sekolah.</li>
+                                    </ul>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="exp-slide">
+                            <article class="exp-card">
+                                <div class="exp-photos" data-count="1">
+                                    <button type="button" class="exp-photo" aria-label="Perbesar foto 1"><img src="kerja/pramuka1.png" alt="Sekretaris Umum - foto 1" loading="lazy"></button>
+<button type="button" class="exp-photo" aria-label="Perbesar foto 2"><img src="kerja/pramuka2.png" alt="Sekretaris Umum - foto 2" loading="lazy"></button>
+                                </div>
+                                <div class="p-7 md:p-10 flex flex-col justify-center">
+                                    <span class="text-xs font-semibold text-gray-500 bg-gray-100 px-3 py-1 rounded-full w-fit">Mar 2021 – Mar 2022</span>
+                                    <img src="kerja/foto9.png" alt="Sekretaris Umum" class="exp-cutout exp-cutout-lg" loading="lazy">
+                                    <h4 class="text-2xl font-bold text-gray-900 mt-4">Sekretaris Umum</h4>
+                                    <p class="text-primary font-semibold mt-1">Satuan Karya Pramuka Wira Kartika</p>
+                                    <ul class="mt-5 pt-5 border-t border-gray-100 space-y-2 text-sm text-gray-600 list-disc pl-5 leading-relaxed">
+                                        <li>Bertanggung jawab dalam mengelola administrasi dan kesekretariatan organisasi, memastikan pencatatan serta dokumentasi kegiatan berjalan dengan tertib, dan mendukung kelancaran koordinasi antaranggota dalam pelaksanaan program kerja Saka Wira Kartika.</li>
+                                    </ul>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="py-20">
+            <div class="container mx-auto px-6 max-w-6xl">
+        <div class="rounded-[3rem] p-8 md:p-14 lg:p-16 text-white shadow-2xl shadow-green-200 relative overflow-hidden bg-primary">
+            <div class="absolute top-0 right-0 w-64 h-64 bg-white/10 rounded-full -translate-y-1/2 translate-x-1/2 pointer-events-none"></div>
+            <div class="absolute bottom-0 left-0 w-32 h-32 bg-white/5 rounded-full translate-y-1/2 -translate-x-1/2 pointer-events-none"></div>
+
+            <div class="relative z-10 grid lg:grid-cols-2 gap-10 lg:gap-14 items-start">
+                <!-- KIRI: ajakan + kartu kontak -->
+                <div class="min-w-0">
+                    <span class="inline-block px-4 py-1.5 bg-white/15 text-white text-sm font-semibold rounded-full mb-5">Kontak</span>
+                    <h2 class="text-4xl md:text-5xl font-bold mb-5 leading-tight">Mari Bekerja Sama</h2>
+                    <p class="text-lg text-green-50 mb-8 max-w-xl">[Tuliskan ajakan singkat untuk menghubungi Anda terkait peluang atau kolaborasi.]</p>
+
+                    <div class="space-y-4">
+                        <!-- Email -->
+                        <div class="flex items-center gap-4 rounded-3xl border border-white/20 bg-white/10 p-4 md:p-5 backdrop-blur-sm hover:bg-white/15 hover:border-white/40 transition-all">
+                            <div class="w-12 h-12 shrink-0 rounded-2xl bg-white/15 flex items-center justify-center"><i data-lucide="mail" class="w-5 h-5"></i></div>
+                            <div class="min-w-0 flex-1">
+                                <p class="text-xs font-bold uppercase tracking-wider text-white/70">Email</p>
+                                <p class="font-semibold text-base md:text-lg break-all">fasniefwaj@gmail.com</p>
+                            </div>
+                            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=fasniefwaj@gmail.com" target="_blank" rel="noopener noreferrer" class="shrink-0 w-10 h-10 rounded-full flex items-center justify-center text-white/80 hover:bg-white hover:text-primary transition-colors" aria-label="Kirim email ke fasniefwaj@gmail.com"><i data-lucide="external-link" class="w-5 h-5"></i></a>
+                        </div>
+
+                        <!-- WhatsApp -->
+                        <div class="flex items-center gap-4 rounded-3xl border border-white/20 bg-white/10 p-4 md:p-5 backdrop-blur-sm hover:bg-white/15 hover:border-white/40 transition-all">
+                            <div class="w-12 h-12 shrink-0 rounded-2xl bg-white/15 flex items-center justify-center"><i data-lucide="message-circle" class="w-5 h-5"></i></div>
+                            <div class="min-w-0 flex-1">
+                                <p class="text-xs font-bold uppercase tracking-wider text-white/70">WhatsApp</p>
+                                <p class="font-semibold text-base md:text-lg">+62 857-5879-****</p>
+                            </div>
+                            <a href="https://wa.me/6285758794176" target="_blank" rel="noopener noreferrer" class="shrink-0 w-10 h-10 rounded-full flex items-center justify-center text-white/80 hover:bg-white hover:text-primary transition-colors" aria-label="Buka WhatsApp"><i data-lucide="external-link" class="w-5 h-5"></i></a>
+                        </div>
+
+                        <!-- LinkedIn -->
+                        <div class="flex items-center gap-4 rounded-3xl border border-white/20 bg-white/10 p-4 md:p-5 backdrop-blur-sm hover:bg-white/15 hover:border-white/40 transition-all">
+                            <div class="w-12 h-12 shrink-0 rounded-2xl bg-white/15 flex items-center justify-center">
+                                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                            </div>
+                            <div class="min-w-0 flex-1">
+                                <p class="text-xs font-bold uppercase tracking-wider text-white/70">LinkedIn</p>
+                                <p class="font-semibold text-base md:text-lg break-all">linkedin.com/in/fasniefwa</p>
+                            </div>
+                            <a href="https://www.linkedin.com/in/fasniefwa" target="_blank" rel="noopener noreferrer" class="shrink-0 w-10 h-10 rounded-full flex items-center justify-center text-white/80 hover:bg-white hover:text-primary transition-colors" aria-label="Buka LinkedIn"><i data-lucide="external-link" class="w-5 h-5"></i></a>
+                        </div>
+
+                        <!-- GitHub -->
+                        <div class="flex items-center gap-4 rounded-3xl border border-white/20 bg-white/10 p-4 md:p-5 backdrop-blur-sm hover:bg-white/15 hover:border-white/40 transition-all">
+                            <div class="w-12 h-12 shrink-0 rounded-2xl bg-white/15 flex items-center justify-center">
+                                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+                            </div>
+                            <div class="min-w-0 flex-1">
+                                <p class="text-xs font-bold uppercase tracking-wider text-white/70">GitHub</p>
+                                <p class="font-semibold text-base md:text-lg break-all">github.com/fasniefjn</p>
+                            </div>
+                            <a href="https://github.com/fasniefjn" target="_blank" rel="noopener noreferrer" class="shrink-0 w-10 h-10 rounded-full flex items-center justify-center text-white/80 hover:bg-white hover:text-primary transition-colors" aria-label="Buka GitHub"><i data-lucide="external-link" class="w-5 h-5"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- KANAN: form pesan -->
+                <form id="contact-form" class="rounded-[2rem] border border-white/20 bg-white/10 p-6 md:p-8 backdrop-blur-sm">
+                    <h3 class="text-2xl font-bold mb-6">Kirim Pesan Langsung</h3>
+
+                    <label for="cf-name" class="block text-sm font-semibold mb-2">Nama / Perusahaan</label>
+                    <input id="cf-name" type="text" required placeholder="Nama atau organisasi Anda" class="w-full mb-5 rounded-2xl border border-white/25 bg-white/10 px-4 py-3.5 text-white placeholder-white/60 focus:outline-none focus:border-white focus:ring-2 focus:ring-white/40">
+
+                    <label for="cf-email" class="block text-sm font-semibold mb-2">Email Kerja</label>
+                    <input id="cf-email" type="email" required placeholder="nama@perusahaan.com" class="w-full mb-5 rounded-2xl border border-white/25 bg-white/10 px-4 py-3.5 text-white placeholder-white/60 focus:outline-none focus:border-white focus:ring-2 focus:ring-white/40">
+
+                    <label for="cf-message" class="block text-sm font-semibold mb-2">Pesan / Detail Posisi</label>
+                    <textarea id="cf-message" rows="4" required placeholder="Tulis detail posisi atau kebutuhan proyek..." class="w-full mb-6 rounded-2xl border border-white/25 bg-white/10 px-4 py-3.5 text-white placeholder-white/60 resize-y focus:outline-none focus:border-white focus:ring-2 focus:ring-white/40"></textarea>
+
+                    <button type="submit" class="w-full rounded-full bg-white text-primary font-bold py-4 text-lg hover:scale-[1.02] transition-transform">Kirim Pesan</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+    </main>
+
+    <footer class="ft">
+        <span class="ft-glow" aria-hidden="true"></span>
+        <div class="ft-inner">
+            <div class="ft-brand">
+                <a href="#about" class="ft-name">Fasni Efwa Juniar<span>.</span></a>
+                <p class="ft-role">D3 Manajemen Informatika · Web Developer</p>
+            </div>
+
+            <div class="ft-social">
+                <a href="https://github.com/fasniefjn" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+                </a>
+                <a href="https://www.linkedin.com/in/fasniefwa" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                </a>
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=fasniefwaj@gmail.com&su=Halo%20Fasni" target="_blank" rel="noopener noreferrer" aria-label="Email" title="Email">
+                    <i data-lucide="mail" class="w-5 h-5"></i>
+                </a>
+                <a href="https://wa.me/6285758794176" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" title="WhatsApp">
+                    <i data-lucide="message-circle" class="w-5 h-5"></i>
+                </a>
+            </div>
+
+            <p class="ft-copy">&copy; 2026 Fasni Efwa Juniar. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- MODAL GALERI DOKUMENTASI APLIKASI -->
+    <div id="gallery-modal" class="hidden fixed inset-0 z-[70] items-center justify-center p-3 md:p-6" role="dialog" aria-modal="true" aria-labelledby="gallery-title">
+        <div class="relative w-full max-w-6xl h-[92vh] flex flex-col bg-white rounded-3xl shadow-2xl overflow-hidden">
+            <div class="flex items-center justify-between gap-4 px-5 md:px-6 py-4 border-b border-gray-100">
+                <div class="min-w-0">
+                    <h3 id="gallery-title" class="text-base md:text-lg font-bold text-gray-900 truncate"></h3>
+                    <p id="gallery-counter" class="text-xs text-gray-500"></p>
+                </div>
+                <button type="button" id="gallery-close" class="w-10 h-10 shrink-0 rounded-full text-2xl leading-none text-gray-500 hover:text-primary hover:bg-[#fbf5f7] transition-colors" aria-label="Tutup galeri">&times;</button>
+            </div>
+            <div class="relative flex-1 min-h-0 bg-gray-50 flex items-center justify-center p-3 md:p-6">
+                <button type="button" id="gallery-prev" class="gallery-nav left-2 md:left-4" aria-label="Foto sebelumnya">&lsaquo;</button>
+                <img id="gallery-main" src="" alt="" class="max-w-full max-h-full object-contain rounded-xl shadow-sm">
+                <button type="button" id="gallery-next" class="gallery-nav right-2 md:right-4" aria-label="Foto berikutnya">&rsaquo;</button>
+            </div>
+            <div id="gallery-thumbs" class="flex gap-3 overflow-x-auto px-4 md:px-6 py-3 border-t border-gray-100 bg-white"></div>
+        </div>
+    </div>
+
+    <!-- MODAL GAMBAR (Design & Sertifikat) -->
+    <div id="image-modal" class="hidden fixed inset-0 z-[60] items-center justify-center p-4 md:p-8" role="dialog" aria-modal="true" aria-labelledby="image-modal-title">
+        <div class="relative w-full max-w-4xl max-h-[90vh] flex flex-col bg-white rounded-3xl shadow-2xl overflow-hidden">
+            <div class="flex items-center justify-between px-6 py-4 border-b border-gray-100">
+                <h3 id="image-modal-title" class="text-lg font-bold text-gray-900"></h3>
+                <button type="button" id="image-modal-close" class="w-10 h-10 rounded-full text-2xl leading-none text-gray-500 hover:text-primary hover:bg-[#fbf5f7] transition-colors" aria-label="Tutup">&times;</button>
+            </div>
+            <div id="image-modal-body" class="overflow-y-auto p-4 md:p-6 space-y-4 bg-gray-50"></div>
+        </div>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
