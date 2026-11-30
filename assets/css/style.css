@@ -2984,6 +2984,183 @@ body {
     }
 }
 
+/* Pengalaman: tautan Instagram */
+.exp-links { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1.25rem; }
+.exp-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.5rem 1rem;
+    border-radius: 9999px;
+    border: 1px solid rgba(166, 93, 120, 0.28);
+    background: #fbeef3;
+    color: #A65D78;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color 250ms ease, color 250ms ease, transform 250ms ease, box-shadow 250ms ease;
+}
+.exp-links a:hover,
+.exp-links a:focus-visible {
+    background: #A65D78;
+    color: #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 22px rgba(166, 93, 120, 0.3);
+}
+.exp-links a:focus-visible { outline: 2px solid #A65D78; outline-offset: 3px; }
+
+/* ===== Portofolio: harmonisasi tema dusty pink ===== */
+#projects {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    background:
+        radial-gradient(ellipse at 12% 10%, rgba(255, 255, 255, 0.9), transparent 45%),
+        radial-gradient(ellipse at 90% 90%, rgba(236, 205, 218, 0.5), transparent 50%),
+        linear-gradient(160deg, #ffffff 0%, #fcf4f7 55%, #ffffff 100%);
+}
+#projects::before,
+#projects::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    pointer-events: none;
+    border-radius: 50%;
+}
+#projects::before {
+    top: -9rem; left: -9rem;
+    width: clamp(18rem, 36vw, 32rem); aspect-ratio: 1;
+    background: radial-gradient(circle at 40% 40%, rgba(247, 226, 235, 0.9), transparent 70%);
+}
+#projects::after {
+    bottom: -10rem; right: -6rem;
+    width: clamp(16rem, 32vw, 28rem); aspect-ratio: 1;
+    background: radial-gradient(circle, rgba(235, 211, 222, 0.7), transparent 70%);
+}
+
+/* Header section */
+#projects .text-center > span {
+    background: rgba(255, 255, 255, 0.82);
+    border: 1px solid rgba(166, 93, 120, 0.2);
+    color: #A65D78;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    font-size: 0.72rem;
+    box-shadow: 0 8px 24px rgba(166, 93, 120, 0.08);
+}
+#projects h2 { color: #382521; font-weight: 800; line-height: 1.1; }
+#projects .text-center > p { color: #5b4a53; line-height: 1.7; }
+#projects .text-center::after {
+    content: "";
+    display: block;
+    width: 3.5rem;
+    height: 2px;
+    margin: 1.5rem auto 0;
+    border-radius: 2px;
+    background: linear-gradient(90deg, transparent, #A65D78, transparent);
+}
+
+/* Folder: tiga tingkat warna mauve */
+#project-tabs .folder-apps {
+    --fc-back: linear-gradient(160deg, #8d4a67, #5e2c45);
+    --fc-front: rgba(183, 109, 137, 0.8);
+    --fc-text: #ffffff;
+    --fc-ring: #A65D78;
+}
+#project-tabs .folder-design {
+    --fc-back: linear-gradient(160deg, #e3b3c4, #c98aa3);
+    --fc-front: rgba(247, 224, 232, 0.85);
+    --fc-text: #5a2e42;
+    --fc-ring: #c98aa3;
+}
+#project-tabs .folder-certs {
+    --fc-back: linear-gradient(160deg, #d8b6a4, #b88a78);
+    --fc-front: rgba(247, 232, 222, 0.85);
+    --fc-text: #4f3126;
+    --fc-ring: #b88a78;
+}
+.fc-back { box-shadow: 0 22px 36px -14px rgba(112, 62, 81, 0.4); }
+.fc-front {
+    border-color: rgba(255, 255, 255, 0.7);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.7), 0 16px 30px -12px rgba(112, 62, 81, 0.3);
+}
+.fc-paper { border-color: #ffffff; box-shadow: 0 10px 22px rgba(112, 62, 81, 0.25); }
+.fc-count { letter-spacing: 0.16em; }
+
+/* Kartu isi panel: border dan bayangan mauve (bukan hijau) */
+#projects .project-panel > article {
+    background: rgba(255, 255, 255, 0.9);
+    border-color: rgba(166, 93, 120, 0.16);
+    box-shadow: 0 14px 34px rgba(112, 62, 81, 0.08);
+}
+#projects .project-panel > article:hover {
+    border-color: rgba(166, 93, 120, 0.45);
+    box-shadow: 0 24px 48px rgba(112, 62, 81, 0.16);
+}
+#projects .project-panel > article h3 { color: #382521; }
+#projects .project-panel > article p { color: #5b4a53; }
+#projects .project-panel > article .text-primary { color: #A65D78; letter-spacing: 0.14em; }
+#projects .project-panel > article > div:first-child { background: #fbf5f7; }
+#projects .project-panel > article > p.text-center { color: #382521; }
+
+/* Portofolio: tombol Hak Cipta */
+.copyright-cta { display: flex; justify-content: center; margin: -0.5rem 0 2.5rem; }
+.copyright-btn {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.7rem;
+    padding: 0.5rem 1.2rem 0.5rem 0.5rem;
+    border-radius: 9999px;
+    border: 1px solid rgba(166, 93, 120, 0.28);
+    background: rgba(255, 255, 255, 0.9);
+    color: #88536a;
+    font-size: 0.92rem;
+    font-weight: 700;
+    text-decoration: none;
+    box-shadow: 0 10px 26px rgba(166, 93, 120, 0.14);
+    overflow: hidden;
+    isolation: isolate;
+    transition: color 300ms ease, transform 300ms cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 300ms ease, border-color 300ms ease;
+}
+.copyright-btn::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(135deg, #b76d89, #A65D78);
+    transform: translateX(-101%);
+    transition: transform 380ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.copyright-icon {
+    display: grid;
+    place-items: center;
+    width: 2.2rem;
+    height: 2.2rem;
+    border-radius: 50%;
+    background: #f8e6ee;
+    color: #A65D78;
+    transition: background-color 300ms ease, color 300ms ease;
+}
+.copyright-arrow { transition: transform 300ms ease; }
+.copyright-btn:hover,
+.copyright-btn:focus-visible {
+    color: #ffffff;
+    border-color: #A65D78;
+    transform: translateY(-3px);
+    box-shadow: 0 16px 34px rgba(166, 93, 120, 0.3);
+}
+.copyright-btn:hover::before,
+.copyright-btn:focus-visible::before { transform: translateX(0); }
+.copyright-btn:hover .copyright-icon,
+.copyright-btn:focus-visible .copyright-icon { background: rgba(255, 255, 255, 0.22); color: #ffffff; }
+.copyright-btn:hover .copyright-arrow { transform: translate(2px, -2px); }
+.copyright-btn:focus-visible { outline: 2px solid #A65D78; outline-offset: 3px; }
+@media (max-width: 639px) {
+    .copyright-btn { font-size: 0.85rem; }
+}
+
 /* Satgas PPKS: foto dokumentasi dua orang lebih ke bawah */
 .exp-doc { margin-top: 3.5rem; }
 @media (max-width: 1023px) {
