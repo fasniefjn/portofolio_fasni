@@ -460,10 +460,26 @@
             }
         }
 
+        /* Sertifikat ditampilkan tiga kartu per baris pada layar desktop. */
+        @media (min-width: 1024px) {
+            #project-certs.bento.project-panel {
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+                grid-template-rows: none;
+                grid-auto-rows: 19rem;
+                grid-auto-flow: row;
+            }
+            #project-certs.bento.project-panel > article,
+            #project-certs.bento.project-panel > article.is-wide {
+                grid-column: span 1;
+                grid-row: auto;
+            }
+        }
+
         /* ===== SUSUNAN BENTO DESIGN TERBARU (layar besar) =====
            Baris 1 : Foto 6 | Logo 2 | Logo 1 | Foto 3
            Baris 2 : Foto 6 | Logo 2 | Foto 5 | Foto 7
-           Baris 3 : Foto 8 | Foto 4 | Foto 5 | Foto 7 */
+           Baris 3 : Foto 8 | Foto 4 | Foto 5 | Foto 7
+           Baris 4 : Foto 9 (portrait, di tengah) */
         @media (min-width: 1024px) {
             #project-design.bento.project-panel {
                 grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -480,21 +496,20 @@
             #project-design.bento.project-panel > article:nth-child(4) { grid-column: 2; grid-row: 3; }          /* Foto 4 */
         }
 
-        /* ===== SUSUNAN BENTO SERTIFIKAT =====
-           Kiri  : Sertifikat 1 (tinggi) | Sertifikat 5 (tinggi)
-           Kanan : Sertifikat 2 | Sertifikat 3 | Sertifikat 4 (masing-masing landscape) */
-        @media (min-width: 641px) {
-            #project-certs.bento.project-panel {
-                grid-template-columns: repeat(2, minmax(0, 1fr));
-                grid-template-rows: repeat(6, 7rem);
-                grid-auto-rows: 7rem;
-                max-width: 60rem;
+        @media (min-width: 1024px) {
+            #project-design.bento.project-panel > article:last-child {
+                grid-column: 2 / span 2;
+                justify-self: center;
+                width: min(100%, 24rem);
             }
-            #project-certs.bento.project-panel > article:nth-child(1) { grid-column: 1; grid-row: 1 / span 3; } /* Sertifikat 1 */
-            #project-certs.bento.project-panel > article:nth-child(5) { grid-column: 1; grid-row: 4 / span 3; } /* Sertifikat 5 */
-            #project-certs.bento.project-panel > article:nth-child(2) { grid-column: 2; grid-row: 1 / span 2; } /* Sertifikat 2 */
-            #project-certs.bento.project-panel > article:nth-child(3) { grid-column: 2; grid-row: 3 / span 2; } /* Sertifikat 3 */
-            #project-certs.bento.project-panel > article:nth-child(4) { grid-column: 2; grid-row: 5 / span 2; } /* Sertifikat 4 */
+        }
+
+        @media (min-width: 381px) and (max-width: 1023px) {
+            #project-design.bento.project-panel > article:last-child {
+                grid-column: 1 / span 2;
+                justify-self: center;
+                width: min(100%, 24rem);
+            }
         }
 
         /* Kartu Design & Sertifikat bisa diklik (modal) */

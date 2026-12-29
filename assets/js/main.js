@@ -398,15 +398,13 @@ skillGrid.classList.toggle('is-soft', filter === 'soft');
             panel.classList.add('bento');
 
             panel.querySelectorAll(':scope > article').forEach(card => {
-                // Kartu berisi beberapa lembar (Sertifikat 1) selalu lebar
-                if (card.dataset.images) {
-                    card.classList.add('is-wide');
+                if (card.dataset.shape) {
+                    card.classList.toggle('is-wide', card.dataset.shape === 'landscape');
                     return;
                 }
 
-                // Bisa dipaksa manual: data-shape="landscape" atau "portrait"
-                if (card.dataset.shape) {
-                    card.classList.toggle('is-wide', card.dataset.shape === 'landscape');
+                if (card.dataset.images) {
+                    card.classList.add('is-wide');
                     return;
                 }
 
